@@ -15,9 +15,9 @@ private DcMotor TopLeft, TopRight, BottomLeft, BottomRight;
 private IMU imu;
 
 public void init(HardwareMap hwMap) {
-        TopLeft = hwMap.get(DcMotor.class, "TL");
+        TopLeft = hwMap.get(DcMotor.class, "FL");
     BottomLeft = hwMap.get(DcMotor.class, "BL");
-    TopRight = hwMap.get(DcMotor.class, "TR");
+    TopRight = hwMap.get(DcMotor.class, "FR");
     BottomRight = hwMap.get(DcMotor.class, "BR");
 
     TopLeft.setDirection(DcMotorSimple.Direction.REVERSE);
@@ -31,8 +31,8 @@ public void init(HardwareMap hwMap) {
     imu = hwMap.get(IMU.class, "imu");
 
     RevHubOrientationOnRobot RevOrient = new RevHubOrientationOnRobot(
-            RevHubOrientationOnRobot.LogoFacingDirection.UP,
-            RevHubOrientationOnRobot.UsbFacingDirection.LEFT);
+            RevHubOrientationOnRobot.LogoFacingDirection.LEFT,
+            RevHubOrientationOnRobot.UsbFacingDirection.UP);
 
     imu.initialize(new IMU.Parameters(RevOrient));
 }

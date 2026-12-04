@@ -9,9 +9,9 @@ import org.firstinspires.ftc.teamcode.mechinisms.TestBot1;
 @TeleOp
 public class DriveConfig extends OpMode {
     TestBot1 blWheel = new TestBot1("BL");
-    TestBot1 tlWheel = new TestBot1("TL");
+    TestBot1 tlWheel = new TestBot1("FL");
     TestBot1 brWheel = new TestBot1("BR");
-    TestBot1 trWheel = new TestBot1("TR");
+    TestBot1 trWheel = new TestBot1("FR");
 
     private double speed;
     private double maxSpeed;
@@ -47,7 +47,7 @@ public class DriveConfig extends OpMode {
             strafe = gamepad1.left_stick_x ;
             rotate = gamepad1.right_stick_x;
 
-            drive.driveFieldReletive(forward,strafe,rotate, maxSpeed);
+        drive.driveFieldReletive(forward,strafe,rotate, maxSpeed);
 
 
     }
